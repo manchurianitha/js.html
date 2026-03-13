@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var a=10;
+        if(a%2==0){
+            document.write("even number "+"<br/>")
+        }
+        else{
+            document.write("odd number")
+        }
+        </script>
+    
+    ------------------------------------------------------------------------<br/>
+    <script>
+        // 1. the number is positive or negativ
+        let number = prompt("enter a number");
+        number=Number(number);
+        if (number > 0 ) {
+           document.write("the number is positive"+"<br/>");
+        }
+        else if (number < 0){
+            document.write("The number is negative"+"<br/>");
+        }
+        else{
+            alert("plz enter a valid number");
+        }
+        
+
+    </script>
+
+    -------------------------------------------------------------------------<br/>
+
+    <script>
+        // 2. Eligibility for vote
+        let age = prompt("enter your age");
+        age = Number (age);
+        if (age >= 18) {
+            document.write("u r eligible to the vote"+"<br/>");
+        }
+        else if (age < 18 && age > 0) {
+            document.write("u r not eligible to the vote"+ "<br/>");
+        }
+        else{
+            document.write("plz enter a valide age")
+        }
+    </script>
+
+    -----------------------------------------------------------------------<br/>
+
+    <script>
+        // 3. Biggest num
+        let num1=190;
+        let num2=200;
+        let num3=30;
+
+        if (num1 >= num2 && num1 > num3) {
+        document.write("The biggest number is: "+ num1+"<br/>")
+        }
+        else if (num2 >= num3 && num2>=num1) {
+        document.write("The biggest number is: "+num2+"<br/>");
+        }
+        else{
+        document.write("The biggest number is: "+num3+"<br/>");
+        }
+
+    </script>
+    ----------------------------------------------------------------------------<br/>
+    <script>
+        // 4. user
+        let username = prompt("User Name");
+        let password = prompt("enter password");
+
+        let validuser = "Anitha";
+        let pass = "123456";
+
+        if (username == validuser && password == pass) {
+            document.write("Login Successfully"+"<br/>");
+        }
+        else {
+            document.write("Invalid Username and password"+"<br/>");
+        }
+    </script>
+    ----------------------------------------------------------------------------------<br/>
+    <script>
+        // 5. discount
+        let ages = prompt("5. Enter ur age for discount")
+        let isStudent = true;
+        
+        if ( ages > 50 && isStudent == true) {
+            document.write("u r eligible for discount."+"<br/>");
+        }
+        else {
+            document.write("u r not eligible for the discount."+"<br/>");
+        }
+    </script>
+    -----------------------------------------------------------------------------------<br/>
+    <script>
+        let year = prompt("6. Enter YEAR")
+        if ((year % 4 === 0 && year % 100 !==0) || (year % 400 === 0)) {
+            document.write(year + " - Is a leap year.")
+        }
+        else {
+            document.write(year + " - Is not a leap year.")
+        }
+        
+    </script>
+
+</body>
+</html>

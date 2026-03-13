@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #id1{
+            border: 2px solid black;
+            width: 300px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div id="id1"></div>
+    <script>
+        ele=document.createElement("h1")
+        ele.innerHTML="this is dynamic element"
+        div=document.getElementById("id1")
+        div.appendChild(ele)
+        newele=document.createElement('h2')
+        newele.innerHTML="i am new replace element";
+        div.replaceChild(newele,ele)
+        div.removeChild(newele)
+    </script>
+    
+</body>
+</html>

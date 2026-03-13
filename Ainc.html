@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="id1" src="https://i0.wp.com/picjumbo.com/wp-content/uploads/beautiful-nature-mountain-scenery-with-flowers-free-photo.jpg?w=2210&quality=70" width="300" height="300"/>
+    <button onclick="inc()">inc</button>
+    <button onclick="change()">change</button>
+    <button onclick="undo()">undo</button>
+    <button onclick="add">addattribute</button>
+    <script>
+        function inc(){
+            ele=document.getElementById("id1")
+            w=ele.width
+            h=ele.height
+            ele.width=w+10;
+            ele=height=h+10;
+        }
+        function change(){
+            document.getElementById("id1").src="https://cdn1.igp.com/f_auto,q_auto,t_pnopt12prodlp/products/p-floral-gratitude-bouquet-423549-3.jpg";
+        }
+        function undo(){
+            document.getElementById("id1").src="https://cdn.bhdw.net/im/mountain-trail-lined-with-wildflowers-and-sweeping-views-of-a-sunlit-125290_w635.webp";
+        }
+        function add(){
+            document.getElementById("id1").setAttribute("all","no-image")
+        }
+    </script>
+    
+</body>
+</html>

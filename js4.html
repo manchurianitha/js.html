@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    var text="helo \"word\"";
+    document.write("length of the string is: "+text.length+"<br/>")
+    document.write("uppercase: "+text.toUpperCase()+"<br/>")
+    document.write("lowercase: "+text.toLocaleLowerCase()+"<br/>")
+    document.write("using at method:"+text.at(6)+"<br/>");
+    document.write("using charAt() method:"+text.charAt(-1)+"<br>") //not allow the negativ values
+    document.write("using charCodeAt: "+text.charCodeAt(-3)+"<br/>") // it gives the asky values
+    document.write("using[]: "+text[5]+"<br/>")
+    </script>
+    
+</body>
+</html>

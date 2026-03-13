@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+        h1{
+            color: pink;
+        }
+        #id1{
+            color: blue;
+        }
+    </style>
+<body>
+    <h1>addition of two numbers:<span id="id1"></span></h1>
+    <script>
+    var a=10;
+    var b=20;
+    document.write((a=b)+"<br/>")
+    document.write((a==b)+"<br/>");
+    document.write((a===b)+"<br/>");
+    document.write("addition of two num"+a+b+"<br/>")
+    document.write("addition of two num"+(a+b)+"<br/>")
+    document.getElementById("id1").innerHTML=a+b
+    </script>
+</body>
+</html>
